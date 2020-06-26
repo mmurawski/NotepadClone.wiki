@@ -11,4 +11,5 @@ Features available:
 
 Soon I will add:
 * Undo
+* Find & Replace
 * Sending to a printer. 
